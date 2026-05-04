@@ -1,0 +1,57 @@
+# VCS / IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local database files (never bake credentials into the image)
+*.db
+*.sqlite3
+
+# Test artefacts
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker / linter caches
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# CI / CD
+.github/
+
+# Documentation
+README.md
+*.md
+
+# Environment files (secrets must come from env vars / secrets manager)
+.env
+.env.*
+
+# pre-commit
+.pre-commit-config.yaml
+
+# pyproject / dev deps (not needed at runtime)
+pyproject.toml
+requirements-dev.txt
+
+# Docker itself
+Dockerfile*
+docker-compose*.yml
+.dockerignore
