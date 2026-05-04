@@ -1,0 +1,2 @@
+# Migration scripts are generated here by Alembic.
+# Run: alembic revision --autogenerate -m "description"
